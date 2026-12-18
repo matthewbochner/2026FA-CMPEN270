@@ -1,7 +1,7 @@
 # 2026FA-CMPEN270
-EE210 Fall Semester 2026 
+CMPEN Fall Semester 2026 
 
-• Tools Used: NI myDAQ, NI Multisim and ELVISmx Instrument Launcher, Breadboard/Circuit Components, Soldering Iron, PCB
+• Tools Used: Digital Evaluation Board, Verilog Programming, Logic Circuit Components
 
 ## Copyright & Academic Integrity Notice
 
